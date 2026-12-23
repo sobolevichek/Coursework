@@ -1,0 +1,5 @@
+mode,count,median,min10_20,min50_60
+baseline,272,14.81,15.79,12.9
+strict,248,15.0,15.79,12.9
+nonoverlap,46,14.63,15.79,12.77
+all_available,372,14.63,15.58,12.77
